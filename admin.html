@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Admin Panel — Jamshid Barber</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">🧑‍💼 Admin — Jamshid Barber</div>
+    <nav>
+      <a href="index.html">Bosh sahifa</a>
+      <a href="xizmatlar.html">Xizmatlar</a>
+      <a href="admin.html" class="active">Admin Panel</a>
+    </nav>
+  </header>
+  <main class="container">
+    <h2>Buyurtmalar</h2>
+    <div class="admin-controls">
+      <label>Parol (admin uchun): <input id="adminPass" type="password" placeholder="........"></label>
+      <button id="loginBtn" class="btn">Kirish</button>
+    </div>
+    <div id="ordersArea"></div>
+  </main>
+  <footer class="site-footer">© <span id="yr4"></span> Jamshid Barber</footer>
+  <script src="admin.js"></script>
+</body>
+</html>

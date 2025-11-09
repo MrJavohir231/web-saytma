@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Xizmatlar — Jamshid Barber</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">💈 Jamshid Barber</div>
+    <nav>
+      <a href="index.html">Bosh sahifa</a>
+      <a href="xizmatlar.html" class="active">Xizmatlar</a>
+      <a href="admin.html">Admin Panel</a>
+    </nav>
+  </header>
+  <main class="container">
+    <h2>Xizmatlar va narxlar</h2>
+    <div class="services-grid">
+      <div class="card">
+        <h3>Basic — Soch kesish</h3>
+        <p class="muted">Qisqa va toza uslub</p>
+        <div class="price">30,000 UZS</div>
+      </div>
+      <div class="card">
+        <h3>Soqol xizmatlari</h3>
+        <p class="muted">Tozalash va shakllantirish</p>
+        <div class="price">20,000 UZS</div>
+      </div>
+      <div class="card">
+        <h3>Premium — To'liq paket</h3>
+        <p class="muted">Soch + soqol</p>
+        <div class="price">60,000 UZS</div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">© <span id="yr2"></span> Jamshid Barber</footer>
+  <script>document.getElementById('yr2').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jamshid Barber — Bosh sahifa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">💈 Jamshid Barber</div>
+    <nav>
+      <a href="index.html" class="active">Bosh sahifa</a>
+      <a href="xizmatlar.html">Xizmatlar</a>
+      <a href="admin.html">Admin Panel</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Erkaklar saloni — Zamonaviy, ishonchli</h1>
+        <p>Soch kesish, soqol, styling va professional parvarish. Sifatli xizmat va do'stona muhit.</p>
+        <a class="btn" href="aloqa.html">Biz bilan bog'lanish</a>
+      </div>
+      <div class="hero-img"></div>
+    </section>
+    <section class="about">
+      <h2>Zakaz berish</h2>
+      <p class="muted">Quyidagi forma orqali tezda buyurtma qoldiring. Har bir zakaz admin panelda ko'rinadi.</p>
+      <form id="zakazForm" class="form">
+        <label>Ismingiz <input type="text" id="name" required></label>
+        <label>Telefon raqam <input type="tel" id="phone" placeholder="+99890xxxxxxx" required></label>
+        <label>Xizmat turi
+          <select id="service">
+            <option style="color: black;">Soch kesish</option>
+            <option style="color: black;">Soqol olish</option>
+            <option style="color: black;">To'liq paket</option>
+          </select>
+        </label>
+        <label>Qo'shimcha izoh <textarea id="note" rows="3"></textarea></label>
+        <div class="form-actions">
+          <button type="submit" class="btn">Yuborish</button>
+          <button type="button" id="clear" class="btn ghost">Tozalash</button>
+        </div>
+        <p id="msg" class="muted"></p>
+      </form>
+      <div class="totals" style="margin-top:16px;">
+        <div><strong>Jami zakazlar soni:</strong> <span id="totalCount">0</span></div>
+        <div><strong>Umumiy summa:</strong> <span id="totalSum">0</span> UZS</div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">© <span id="yr"></span> Jamshid Barber</footer>
+  <script src="script.js"></script>
+</body>
+</html>
+<main class="container">
+    <h2>Aloqa</h2>
+    <p class="muted">Telefon orqali yoki manzilga tashrif buyurib bog'laning.</p>
+    <ul class="info-list">
+      <li><strong>Telefon:</strong> <a href="tel:+998 94 418 89 98">+998 94 418 89 98</a></li>
+      <li><strong>Email:</strong>kurbonovj322@gmail.com</li>
+      <li><strong>Manzil:</strong> Tashkent, Chilonzor </li>
+      <li><strong>Ish vaqti:</strong> Dushanba — Shanba, 09:00 — 21:00</li>
+    </ul>
+  </main>
